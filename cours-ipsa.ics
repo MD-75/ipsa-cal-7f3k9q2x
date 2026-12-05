@@ -25,8 +25,1352 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:auriga-6871@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260907T133000
+DTEND;TZID=Europe/Paris:20260907T180000
+SUMMARY:Rentrée A4 S7
+LOCATION:BC501 - Bleriot - Salle 501
+DESCRIPTION:Rentrée A4 S7
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6254@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260908T133000
+DTEND;TZID=Europe/Paris:20260908T153000
+SUMMARY:CM · Aérodynamique
+LOCATION:BC608 - Bleriot - Salle 608
+DESCRIPTION:Aérodynamique : Dynamique des fluides incompressibles\nCM 1/5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6243@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260908T153000
+DTEND;TZID=Europe/Paris:20260908T173000
+SUMMARY:CM · Fabrication additive
+LOCATION:BC605 - Bleriot - Salle 605
+DESCRIPTION:Introduction à la fabrication additive\nCM 1/3
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6344@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260909T083000
+DTEND;TZID=Europe/Paris:20260909T103000
+SUMMARY:CM · Automatique
+LOCATION:BC308 - Bleriot - Salle 308
+DESCRIPTION:Automatique : Conception des systèmes linéaires et continus\n
+ CM 1/5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6265@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260910T083000
+DTEND;TZID=Europe/Paris:20260910T103000
+SUMMARY:CM · English
+LOCATION:BC309 - Bleriot - Salle 309
+DESCRIPTION:English for recruitment (pour les étudiants français)\nCM 1/1
+ 0
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6264@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260911T103000
+DTEND;TZID=Europe/Paris:20260911T123000
+SUMMARY:TD · Aérodynamique
+LOCATION:BC606 - Bleriot - Salle 606
+DESCRIPTION:Aérodynamique : Dynamique des fluides incompressibles\nTD 1/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6329@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260912T083000
+DTEND;TZID=Europe/Paris:20260912T103000
+SUMMARY:CM · Contrôle des systèmes digitaux
+LOCATION:BC501 - Bleriot - Salle 501
+DESCRIPTION:Contrôle des Système Digitaux\nCM 1/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6330@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260912T103000
+DTEND;TZID=Europe/Paris:20260912T123000
+SUMMARY:TD · Contrôle des systèmes digitaux
+LOCATION:BC501 - Bleriot - Salle 501
+DESCRIPTION:Contrôle des Système Digitaux\nTD 1/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6343@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260915T083000
+DTEND;TZID=Europe/Paris:20260915T103000
+SUMMARY:CM · Psychosociologie & droit social
+LOCATION:BC308 - Bleriot - Salle 308
+DESCRIPTION:Psychosociologie du travail et droit social\nCM 1/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6249@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260915T103000
+DTEND;TZID=Europe/Paris:20260915T123000
+SUMMARY:CM · Psychosociologie & droit social
+LOCATION:BC209 - Bleriot - Salle 209
+DESCRIPTION:Psychosociologie du travail et droit social\nCM 2/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6422@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260915T133000
+DTEND;TZID=Europe/Paris:20260915T153000
+SUMMARY:CM · Aérodynamique
+LOCATION:BC308 - Bleriot - Salle 308
+DESCRIPTION:Aérodynamique : Dynamique des fluides incompressibles\nCM 2/5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6354@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260915T153000
+DTEND;TZID=Europe/Paris:20260915T173000
+SUMMARY:CM · Outils mathématiques
+LOCATION:BC507 - Bleriot - Salle 507
+DESCRIPTION:Outils mathématiques avancés pour la science des données et 
+ la prise de décision - Projet de science\nCM 1/8
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6357@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260916T083000
+DTEND;TZID=Europe/Paris:20260916T103000
+SUMMARY:TD · Automatique
+LOCATION:BC404 - Bleriot - Salle 404
+DESCRIPTION:Automatique : Conception des systèmes linéaires et continus\n
+ TD 1/5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6362@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260916T103000
+DTEND;TZID=Europe/Paris:20260916T123000
+SUMMARY:TP · Psychosociologie & droit social
+LOCATION:BC308 - Bleriot - Salle 308
+DESCRIPTION:Psychosociologie du travail et droit social\nTP 1/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6365@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260916T133000
+DTEND;TZID=Europe/Paris:20260916T153000
+SUMMARY:TD · Fabrication additive
+LOCATION:BC114 - Bleriot - Salle 114
+DESCRIPTION:Introduction à la fabrication additive\nTD 1/3
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6370@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260917T103000
+DTEND;TZID=Europe/Paris:20260917T123000
+SUMMARY:CM · English
+LOCATION:BC309 - Bleriot - Salle 309
+DESCRIPTION:English for recruitment (pour les étudiants français)\nCM 2/1
+ 0
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6377@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260918T083000
+DTEND;TZID=Europe/Paris:20260918T103000
+SUMMARY:TD · Aérodynamique
+LOCATION:BC404 - Bleriot - Salle 404
+DESCRIPTION:Aérodynamique : Dynamique des fluides incompressibles\nTD 2/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6379@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260918T103000
+DTEND;TZID=Europe/Paris:20260918T123000
+SUMMARY:CM · Ingénierie des Systèmes
+LOCATION:BC608 - Bleriot - Salle 608
+DESCRIPTION:Ingénierie des Systèmes - Innovation et créativité\nCM 1/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6324@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260918T133000
+DTEND;TZID=Europe/Paris:20260918T153000
+SUMMARY:CM · Microcontrôleurs
+LOCATION:BL021 - Bleriot - Salle 021
+DESCRIPTION:Microcontrôleurs et leurs applications\nCM 1/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6327@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260918T153000
+DTEND;TZID=Europe/Paris:20260918T173000
+SUMMARY:TD · Microcontrôleurs
+LOCATION:BL021 - Bleriot - Salle 021
+DESCRIPTION:Microcontrôleurs et leurs applications\ntd 1/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6328@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260918T173000
+DTEND;TZID=Europe/Paris:20260918T193000
+SUMMARY:CM · Microcontrôleurs
+LOCATION:BL021 - Bleriot - Salle 021
+DESCRIPTION:Microcontrôleurs et leurs applications\nCM 2/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6386@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260919T083000
+DTEND;TZID=Europe/Paris:20260919T123000
+SUMMARY:TP · Contrôle des systèmes digitaux
+LOCATION:
+DESCRIPTION:Contrôle des Système Digitaux\nTP 1/6  Cours sur Teams
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6392@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260921T083000
+DTEND;TZID=Europe/Paris:20260921T103000
+SUMMARY:CM · Outils mathématiques
+LOCATION:BC502 - Bleriot - Salle 502
+DESCRIPTION:Outils mathématiques avancés pour la science des données et 
+ la prise de décision - Projet de science\nCM 2/8
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6394@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260921T103000
+DTEND;TZID=Europe/Paris:20260921T123000
+SUMMARY:TD · Outils mathématiques
+LOCATION:BC402 - Bleriot - Salle 402
+DESCRIPTION:Outils mathématiques avancés pour la science des données et 
+ la prise de décision - Projet de science\nTD 1/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6399@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260921T153000
+DTEND;TZID=Europe/Paris:20260921T173000
+SUMMARY:CM · Automatique
+LOCATION:BC308 - Bleriot - Salle 308
+DESCRIPTION:Automatique : Conception des systèmes linéaires et continus\n
+ CM 2/5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6406@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260922T083000
+DTEND;TZID=Europe/Paris:20260922T103000
+SUMMARY:TP · Psychosociologie & droit social
+LOCATION:BC115 - Bleriot - Salle 115
+DESCRIPTION:Psychosociologie du travail et droit social\nTP 2/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6403@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260922T103000
+DTEND;TZID=Europe/Paris:20260922T123000
+SUMMARY:TD · Automatique
+LOCATION:BC115 - Bleriot - Salle 115
+DESCRIPTION:Automatique : Conception des systèmes linéaires et continus\n
+ TD 2/5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6348@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260922T133000
+DTEND;TZID=Europe/Paris:20260922T153000
+SUMMARY:CM · Aérodynamique
+LOCATION:BC308 - Bleriot - Salle 308
+DESCRIPTION:Aérodynamique : Dynamique des fluides incompressibles\nCM 3/5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6424@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260922T153000
+DTEND;TZID=Europe/Paris:20260922T173000
+SUMMARY:CM · Fabrication additive
+LOCATION:BC506 - Bleriot - Salle 506
+DESCRIPTION:Introduction à la fabrication additive\nCM 2/3
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6426@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260923T083000
+DTEND;TZID=Europe/Paris:20260923T103000
+SUMMARY:CM · Aérodynamique : Dynamique des fluides compressibles
+LOCATION:BC209 - Bleriot - Salle 209
+DESCRIPTION:Aérodynamique : Dynamique des fluides compressibles\nCM 1/2
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6441@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260923T133000
+DTEND;TZID=Europe/Paris:20260923T163000
+SUMMARY:CM · Ingénierie des Systèmes
+LOCATION:AMPHI-017
+DESCRIPTION:Ingénierie des Systèmes - Innovation et créativité\nCM 2/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6452@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260924T083000
+DTEND;TZID=Europe/Paris:20260924T103000
+SUMMARY:CM · English
+LOCATION:BC402 - Bleriot - Salle 402
+DESCRIPTION:English for recruitment (pour les étudiants français)\nCM 3/1
+ 0
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6456@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260925T103000
+DTEND;TZID=Europe/Paris:20260925T123000
+SUMMARY:TD · Aérodynamique
+LOCATION:BC502 - Bleriot - Salle 502
+DESCRIPTION:Aérodynamique : Dynamique des fluides incompressibles\nTD 3/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6464@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260925T133000
+DTEND;TZID=Europe/Paris:20260925T153000
+SUMMARY:TD · Microcontrôleurs
+LOCATION:BC115 - Bleriot - Salle 115
+DESCRIPTION:Microcontrôleurs et leurs applications\nTD 2/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6465@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260925T153000
+DTEND;TZID=Europe/Paris:20260925T193000
+SUMMARY:TP · Microcontrôleurs
+LOCATION:BC402 - Bleriot - Salle 402
+DESCRIPTION:Microcontrôleurs et leurs applications\nTP 1/3
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6467@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260926T083000
+DTEND;TZID=Europe/Paris:20260926T103000
+SUMMARY:CM · Contrôle des systèmes digitaux
+LOCATION:BC114 - Bleriot - Salle 114
+DESCRIPTION:Contrôle des Système Digitaux\nCM 2/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6469@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260926T103000
+DTEND;TZID=Europe/Paris:20260926T123000
+SUMMARY:TD · Contrôle des systèmes digitaux
+LOCATION:BC114 - Bleriot - Salle 114
+DESCRIPTION:Contrôle des Système Digitaux\nTD 2/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6428@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260928T083000
+DTEND;TZID=Europe/Paris:20260928T103000
+SUMMARY:TD · Aérodynamique : Dynamique des fluides compressibles
+LOCATION:BC411 - Bleriot - Salle 411
+DESCRIPTION:Aérodynamique : Dynamique des fluides compressibles\nTD 1/2
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6486@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260928T103000
+DTEND;TZID=Europe/Paris:20260928T123000
+SUMMARY:PROJ · Outils mathématiques
+LOCATION:BC409 - Bleriot - Salle 409
+DESCRIPTION:Outils mathématiques avancés pour la science des données et 
+ la prise de décision - Projet de science\nPROJET 1/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6488@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260929T083000
+DTEND;TZID=Europe/Paris:20260929T103000
+SUMMARY:CM · Automatique
+LOCATION:BC207 - Bleriot - Salle 207
+DESCRIPTION:Automatique : Conception des systèmes linéaires et continus\n
+ CM 3/5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6492@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260929T103000
+DTEND;TZID=Europe/Paris:20260929T123000
+SUMMARY:CM · Aérodynamique
+LOCATION:BC501 - Bleriot - Salle 501
+DESCRIPTION:Aérodynamique : Dynamique des fluides incompressibles\nCM 4/5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6493@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260929T133000
+DTEND;TZID=Europe/Paris:20260929T153000
+SUMMARY:TD · Aérodynamique
+LOCATION:BC409 - Bleriot - Salle 409
+DESCRIPTION:Aérodynamique : Dynamique des fluides incompressibles\nTD 4/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-15088@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260929T153000
+DTEND;TZID=Europe/Paris:20260929T170000
+SUMMARY:STAGE_A4 · Stage
+LOCATION:BC602 - Bleriot - Salle 602
+DESCRIPTION:Stage
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6504@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260930T083000
+DTEND;TZID=Europe/Paris:20260930T103000
+SUMMARY:TD · Automatique
+LOCATION:BC404 - Bleriot - Salle 404
+DESCRIPTION:Automatique : Conception des systèmes linéaires et continus\n
+ TD 3/5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6516@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20260930T103000
+DTEND;TZID=Europe/Paris:20260930T123000
+SUMMARY:TP · Psychosociologie & droit social
+LOCATION:BL018C - Bleriot - Salle 018C
+DESCRIPTION:Psychosociologie du travail et droit social\nTP 3/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6525@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261001T103000
+DTEND;TZID=Europe/Paris:20261001T123000
+SUMMARY:CM · English
+LOCATION:AC203 - Ariane - Salle 203
+DESCRIPTION:English for recruitment (pour les étudiants français)\nCM 4/1
+ 0
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6540@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261005T083000
+DTEND;TZID=Europe/Paris:20261005T103000
+SUMMARY:TD · Fabrication additive
+LOCATION:BC115 - Bleriot - Salle 115
+DESCRIPTION:Introduction à la fabrication additive\nTD 2/3
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6543@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261005T103000
+DTEND;TZID=Europe/Paris:20261005T123000
+SUMMARY:CM · Psychosociologie & droit social
+LOCATION:BC510 - Bleriot - Salle 510
+DESCRIPTION:Psychosociologie du travail et droit social\nCM 3/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6544@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261005T133000
+DTEND;TZID=Europe/Paris:20261005T173000
+SUMMARY:TP · Automatique
+LOCATION:BC408 - Bleriot - Salle 408
+DESCRIPTION:Automatique : Conception des systèmes linéaires et continus\n
+ TP 1/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6557@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261006T133000
+DTEND;TZID=Europe/Paris:20261006T153000
+SUMMARY:CM · Outils mathématiques
+LOCATION:BC209 - Bleriot - Salle 209
+DESCRIPTION:Outils mathématiques avancés pour la science des données et 
+ la prise de décision - Projet de science\nCM 3/8
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6562@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261007T083000
+DTEND;TZID=Europe/Paris:20261007T103000
+SUMMARY:CM · Swarm Robotics
+LOCATION:BC209 - Bleriot - Salle 209
+DESCRIPTION:Swarm Robotics algorithms and application in control and design
+  of dynamical system\nCM 1/3
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6596@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261007T103000
+DTEND;TZID=Europe/Paris:20261007T123000
+SUMMARY:CM · Psychosociologie & droit social
+LOCATION:BC510 - Bleriot - Salle 510
+DESCRIPTION:Psychosociologie du travail et droit social\nCM 4/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6572@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261008T083000
+DTEND;TZID=Europe/Paris:20261008T103000
+SUMMARY:CM · English
+LOCATION:BC607 - Bleriot - Salle 607
+DESCRIPTION:English for recruitment (pour les étudiants français)\nCM 5/1
+ 0
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-18746@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261008T083000
+DTEND;TZID=Europe/Paris:20261008T173000
+SUMMARY:EVN · MyJob project
+LOCATION:
+DESCRIPTION:MyJob project\nForum des entreprises  Présence Obligatoire pou
+ r les A5 le matin
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-4192@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261008T133000
+DTEND;TZID=Europe/Paris:20261008T173000
+SUMMARY:ASSOCIATIONS IPSA
+LOCATION:
+DESCRIPTION:ASSOCIATIONS IPSA
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6566@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261009T083000
+DTEND;TZID=Europe/Paris:20261009T103000
+SUMMARY:CM · Aérodynamique : Dynamique des fluides compressibles
+LOCATION:BC307 - Bleriot - Salle 307
+DESCRIPTION:Aérodynamique : Dynamique des fluides compressibles\nCM 2/2
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6577@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261009T103000
+DTEND;TZID=Europe/Paris:20261009T123000
+SUMMARY:CM · Aérodynamique
+LOCATION:BC501 - Bleriot - Salle 501
+DESCRIPTION:Aérodynamique : Dynamique des fluides incompressibles\nCM 5/5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6581@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261009T133000
+DTEND;TZID=Europe/Paris:20261009T163000
+SUMMARY:CM · Ingénierie des Systèmes
+LOCATION:BC409 - Bleriot - Salle 409
+DESCRIPTION:Ingénierie des Systèmes - Innovation et créativité\nCM 3/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-12990@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261009T163000
+DTEND;TZID=Europe/Paris:20261009T183000
+SUMMARY:TD · Soft Skills & Gestion de projet
+LOCATION:BC409 - Bleriot - Salle 409
+DESCRIPTION:Soft Skills et Gestion de projet - Conduite et gestion de proje
+ t complexe\nTD 1/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6590@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261010T083000
+DTEND;TZID=Europe/Paris:20261010T123000
+SUMMARY:TP · Contrôle des systèmes digitaux
+LOCATION:BC114 - Bleriot - Salle 114
+DESCRIPTION:Contrôle des Système Digitaux\nTP 2/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6597@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261012T083000
+DTEND;TZID=Europe/Paris:20261012T103000
+SUMMARY:TD · Swarm Robotics
+LOCATION:BC608 - Bleriot - Salle 608
+DESCRIPTION:Swarm Robotics algorithms and application in control and design
+  of dynamical system\nTD 1/3
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6600@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261012T133000
+DTEND;TZID=Europe/Paris:20261012T153000
+SUMMARY:CM · Outils mathématiques
+LOCATION:BC209 - Bleriot - Salle 209
+DESCRIPTION:Outils mathématiques avancés pour la science des données et 
+ la prise de décision - Projet de science\nCM 4/8
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6601@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261012T153000
+DTEND;TZID=Europe/Paris:20261012T173000
+SUMMARY:TD · Outils mathématiques
+LOCATION:BC302 - Bleriot - Salle 302
+DESCRIPTION:Outils mathématiques avancés pour la science des données et 
+ la prise de décision - Projet de science\nTD 2/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6610@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261013T083000
+DTEND;TZID=Europe/Paris:20261013T103000
+SUMMARY:CM · Ingénierie des Systèmes
+LOCATION:BC409 - Bleriot - Salle 409
+DESCRIPTION:Ingénierie des Systèmes - Innovation et créativité\nCM 4/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6651@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261013T153000
+DTEND;TZID=Europe/Paris:20261013T173000
+SUMMARY:CM · Swarm Robotics
+LOCATION:BC502 - Bleriot - Salle 502
+DESCRIPTION:Swarm Robotics algorithms and application in control and design
+  of dynamical system\nCM 2/3
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6612@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261014T083000
+DTEND;TZID=Europe/Paris:20261014T103000
+SUMMARY:CM · Automatique
+LOCATION:BC308 - Bleriot - Salle 308
+DESCRIPTION:Automatique : Conception des systèmes linéaires et continus\n
+ CM 4/5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6613@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261014T103000
+DTEND;TZID=Europe/Paris:20261014T123000
+SUMMARY:TD · Automatique
+LOCATION:BC409 - Bleriot - Salle 409
+DESCRIPTION:Automatique : Conception des systèmes linéaires et continus\n
+ TD 4/5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6574@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261014T153000
+DTEND;TZID=Europe/Paris:20261014T173000
+SUMMARY:TD · Aérodynamique : Dynamique des fluides compressibles
+LOCATION:BC606 - Bleriot - Salle 606
+DESCRIPTION:Aérodynamique : Dynamique des fluides compressibles\nTD 2/2
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6617@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261015T103000
+DTEND;TZID=Europe/Paris:20261015T123000
+SUMMARY:CM · English
+LOCATION:BC404 - Bleriot - Salle 404
+DESCRIPTION:English for recruitment (pour les étudiants français)\nCM 6/1
+ 0
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6626@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261017T083000
+DTEND;TZID=Europe/Paris:20261017T103000
+SUMMARY:CM · Contrôle des systèmes digitaux
+LOCATION:
+DESCRIPTION:Contrôle des Système Digitaux\nCM 3/6 Cours sur Teams
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6627@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261017T103000
+DTEND;TZID=Europe/Paris:20261017T123000
+SUMMARY:TD · Contrôle des systèmes digitaux
+LOCATION:
+DESCRIPTION:Contrôle des Système Digitaux\nTD 3/6 Cours sur Teams
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6633@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261019T083000
+DTEND;TZID=Europe/Paris:20261019T103000
+SUMMARY:TP · Psychosociologie & droit social
+LOCATION:BC301 - Bleriot - Salle 301
+DESCRIPTION:Psychosociologie du travail et droit social\nTP 4/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6640@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261019T133000
+DTEND;TZID=Europe/Paris:20261019T163000
+SUMMARY:TD · Ingénierie des Systèmes
+LOCATION:BC410 - Bleriot - Salle 410
+DESCRIPTION:Ingénierie des Systèmes - Innovation et créativité\nTD 1/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6645@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261020T083000
+DTEND;TZID=Europe/Paris:20261020T123000
+SUMMARY:TP · Automatique
+LOCATION:BC408 - Bleriot - Salle 408
+DESCRIPTION:Automatique : Conception des systèmes linéaires et continus\n
+ TP 2/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6650@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261020T133000
+DTEND;TZID=Europe/Paris:20261020T153000
+SUMMARY:PROJ · Outils mathématiques
+LOCATION:BC408 - Bleriot - Salle 408
+DESCRIPTION:Outils mathématiques avancés pour la science des données et 
+ la prise de décision - Projet de science\nPROJET 2/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6655@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261021T133000
+DTEND;TZID=Europe/Paris:20261021T153000
+SUMMARY:Partiel · Aérodynamique
+LOCATION:BC115 - Bleriot - Salle 115
+DESCRIPTION:Aérodynamique : Dynamique des fluides incompressibles
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6658@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261022T083000
+DTEND;TZID=Europe/Paris:20261022T103000
+SUMMARY:CM · English
+LOCATION:BC202 - Bleriot - Salle 202
+DESCRIPTION:English for recruitment (pour les étudiants français)\nCM 7/1
+ 0
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6663@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261023T093000
+DTEND;TZID=Europe/Paris:20261023T103000
+SUMMARY:Partiel · Aérodynamique : Dynamique des fluides compressibles
+LOCATION:BC209 - Bleriot - Salle 209
+DESCRIPTION:Aérodynamique : Dynamique des fluides compressibles
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-7096@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261023T133000
+DTEND;TZID=Europe/Paris:20261023T153000
+SUMMARY:TD · Microcontrôleurs
+LOCATION:BC410 - Bleriot - Salle 410
+DESCRIPTION:Microcontrôleurs et leurs applications\nTD 3/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-7097@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261023T153000
+DTEND;TZID=Europe/Paris:20261023T193000
+SUMMARY:TP · Microcontrôleurs
+LOCATION:BC401 - Bleriot - Salle 401
+DESCRIPTION:Microcontrôleurs et leurs applications\nTP 2/3
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-7011@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261024T083000
+DTEND;TZID=Europe/Paris:20261024T123000
+SUMMARY:TP · Contrôle des systèmes digitaux
+LOCATION:BC115 - Bleriot - Salle 115
+DESCRIPTION:Contrôle des Système Digitaux\nTP 3/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6714@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261102T133000
+DTEND;TZID=Europe/Paris:20261102T173000
+SUMMARY:TP · Swarm Robotics
+LOCATION:BC409 - Bleriot - Salle 409
+DESCRIPTION:Swarm Robotics algorithms and application in control and design
+  of dynamical system\nTP 1/3
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6739@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261103T083000
+DTEND;TZID=Europe/Paris:20261103T103000
+SUMMARY:CM · Automatique
+LOCATION:BC308 - Bleriot - Salle 308
+DESCRIPTION:Automatique : Conception des systèmes linéaires et continus\n
+ CM 5/5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6745@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261103T133000
+DTEND;TZID=Europe/Paris:20261103T153000
+SUMMARY:CM · Swarm Robotics
+LOCATION:BC506 - Bleriot - Salle 506
+DESCRIPTION:Swarm Robotics algorithms and application in control and design
+  of dynamical system\nCM 3/3
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6754@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261104T083000
+DTEND;TZID=Europe/Paris:20261104T123000
+SUMMARY:TP · Swarm Robotics
+LOCATION:BC209 - Bleriot - Salle 209
+DESCRIPTION:Swarm Robotics algorithms and application in control and design
+  of dynamical system\nTP 2/3
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6753@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261104T133000
+DTEND;TZID=Europe/Paris:20261104T153000
+SUMMARY:TD · Ingénierie des Systèmes
+LOCATION:BC410 - Bleriot - Salle 410
+DESCRIPTION:Ingénierie des Systèmes - Innovation et créativité\nTD 2/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6756@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261104T153000
+DTEND;TZID=Europe/Paris:20261104T173000
+SUMMARY:TD · Automatique
+LOCATION:BC410 - Bleriot - Salle 410
+DESCRIPTION:Automatique : Conception des systèmes linéaires et continus\n
+ TD 5/5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6757@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261105T103000
+DTEND;TZID=Europe/Paris:20261105T123000
+SUMMARY:CM · English
+LOCATION:BC404 - Bleriot - Salle 404
+DESCRIPTION:English for recruitment (pour les étudiants français)\nCM 8/1
+ 0
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6760@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261106T083000
+DTEND;TZID=Europe/Paris:20261106T103000
+SUMMARY:CM · Fabrication additive
+LOCATION:BC408 - Bleriot - Salle 408
+DESCRIPTION:Introduction à la fabrication additive\nCM 3/3
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-7038@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261106T133000
+DTEND;TZID=Europe/Paris:20261106T153000
+SUMMARY:CM · Microcontrôleurs
+LOCATION:BC506 - Bleriot - Salle 506
+DESCRIPTION:Microcontrôleurs et leurs applications\nCM 3/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-7039@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261106T153000
+DTEND;TZID=Europe/Paris:20261106T173000
+SUMMARY:TD · Microcontrôleurs
+LOCATION:BC508 - Bleriot - Salle 508
+DESCRIPTION:Microcontrôleurs et leurs applications\nTD 4/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-7040@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261106T173000
+DTEND;TZID=Europe/Paris:20261106T193000
+SUMMARY:CM · Microcontrôleurs
+LOCATION:BC508 - Bleriot - Salle 508
+DESCRIPTION:Microcontrôleurs et leurs applications\nCM 4/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6768@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261107T083000
+DTEND;TZID=Europe/Paris:20261107T103000
+SUMMARY:CM · Contrôle des systèmes digitaux
+LOCATION:BC301 - Bleriot - Salle 301
+DESCRIPTION:Contrôle des Système Digitaux\nCM 4/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6769@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261107T103000
+DTEND;TZID=Europe/Paris:20261107T123000
+SUMMARY:TD · Contrôle des systèmes digitaux
+LOCATION:BC301 - Bleriot - Salle 301
+DESCRIPTION:Contrôle des Système Digitaux\nTD 4/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6743@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261109T103000
+DTEND;TZID=Europe/Paris:20261109T123000
+SUMMARY:CM · Outils mathématiques
+LOCATION:BC209 - Bleriot - Salle 209
+DESCRIPTION:Outils mathématiques avancés pour la science des données et 
+ la prise de décision - Projet de science\nCM 5/8
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6991@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261109T133000
+DTEND;TZID=Europe/Paris:20261109T153000
+SUMMARY:TP · Psychosociologie & droit social
+LOCATION:BC301 - Bleriot - Salle 301
+DESCRIPTION:Psychosociologie du travail et droit social\nTP 5/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6989@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261109T153000
+DTEND;TZID=Europe/Paris:20261109T173000
+SUMMARY:TD · Fabrication additive
+LOCATION:BC202 - Bleriot - Salle 202
+DESCRIPTION:Introduction à la fabrication additive\nTD 3/3
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6996@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261110T093000
+DTEND;TZID=Europe/Paris:20261110T123000
+SUMMARY:TD · Ingénierie des Systèmes
+LOCATION:BC607 - Bleriot - Salle 607
+DESCRIPTION:Ingénierie des Systèmes - Innovation et créativité\nTD 3/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6999@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261110T133000
+DTEND;TZID=Europe/Paris:20261110T153000
+SUMMARY:CM · Outils mathématiques
+LOCATION:BC309 - Bleriot - Salle 309
+DESCRIPTION:Outils mathématiques avancés pour la science des données et 
+ la prise de décision - Projet de science\nCM 6/8
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-7000@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261110T153000
+DTEND;TZID=Europe/Paris:20261110T173000
+SUMMARY:TD · Outils mathématiques
+LOCATION:BC402 - Bleriot - Salle 402
+DESCRIPTION:Outils mathématiques avancés pour la science des données et 
+ la prise de décision - Projet de science\nTD 3/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-7001@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261112T083000
+DTEND;TZID=Europe/Paris:20261112T103000
+SUMMARY:CM · English
+LOCATION:BC410 - Bleriot - Salle 410
+DESCRIPTION:English for recruitment (pour les étudiants français)\nCM 9/1
+ 0
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-12999@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261113T153000
+DTEND;TZID=Europe/Paris:20261113T173000
+SUMMARY:TD · Soft Skills & Gestion de projet
+LOCATION:AC204 - Ariane - Salle 204
+DESCRIPTION:Soft Skills et Gestion de projet - Conduite et gestion de proje
+ t complexe\nTD 2/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-7010@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261114T083000
+DTEND;TZID=Europe/Paris:20261114T123000
+SUMMARY:TP · Contrôle des systèmes digitaux
+LOCATION:BC115 - Bleriot - Salle 115
+DESCRIPTION:Contrôle des Système Digitaux\nTP 4/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-7015@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261116T083000
+DTEND;TZID=Europe/Paris:20261116T123000
+SUMMARY:TP · Automatique
+LOCATION:BC408 - Bleriot - Salle 408
+DESCRIPTION:Automatique : Conception des systèmes linéaires et continus\n
+ TP 3/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-7018@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261116T153000
+DTEND;TZID=Europe/Paris:20261116T173000
+SUMMARY:PROJ · Outils mathématiques
+LOCATION:BC408 - Bleriot - Salle 408
+DESCRIPTION:Outils mathématiques avancés pour la science des données et 
+ la prise de décision - Projet de science\nPROJET 3/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-7023@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261117T083000
+DTEND;TZID=Europe/Paris:20261117T103000
+SUMMARY:TD · Swarm Robotics
+LOCATION:BC301 - Bleriot - Salle 301
+DESCRIPTION:Swarm Robotics algorithms and application in control and design
+  of dynamical system\nTD 2/3
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-7025@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261117T133000
+DTEND;TZID=Europe/Paris:20261117T173000
+SUMMARY:TP · Fabrication additive
+LOCATION:BL024 - Bleriot - Salle 024
+DESCRIPTION:Introduction à la fabrication additive\nTP 1/1
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6713@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261118T133000
+DTEND;TZID=Europe/Paris:20261118T153000
+SUMMARY:TP · Psychosociologie & droit social
+LOCATION:BC410 - Bleriot - Salle 410
+DESCRIPTION:Psychosociologie du travail et droit social\nTP 6/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-7032@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261119T103000
+DTEND;TZID=Europe/Paris:20261119T123000
+SUMMARY:CM · English
+LOCATION:BC202 - Bleriot - Salle 202
+DESCRIPTION:English for recruitment (pour les étudiants français)\nCM 10/
+ 10
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6765@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261120T133000
+DTEND;TZID=Europe/Paris:20261120T153000
+SUMMARY:TD · Microcontrôleurs
+LOCATION:BC507 - Bleriot - Salle 507
+DESCRIPTION:Microcontrôleurs et leurs applications\nTD 5/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6767@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261120T153000
+DTEND;TZID=Europe/Paris:20261120T193000
+SUMMARY:TP · Microcontrôleurs
+LOCATION:BC602 - Bleriot - Salle 602
+DESCRIPTION:Microcontrôleurs et leurs applications\nTP 3/3
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-7041@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261121T083000
+DTEND;TZID=Europe/Paris:20261121T103000
+SUMMARY:CM · Contrôle des systèmes digitaux
+LOCATION:BC301 - Bleriot - Salle 301
+DESCRIPTION:Contrôle des Système Digitaux\nCM 5/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-7042@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261121T103000
+DTEND;TZID=Europe/Paris:20261121T123000
+SUMMARY:TD · Contrôle des systèmes digitaux
+LOCATION:BC301 - Bleriot - Salle 301
+DESCRIPTION:Contrôle des Système Digitaux\nTD 5/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-7047@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261123T083000
+DTEND;TZID=Europe/Paris:20261123T103000
+SUMMARY:TD · Swarm Robotics
+LOCATION:BC408 - Bleriot - Salle 408
+DESCRIPTION:Swarm Robotics algorithms and application in control and design
+  of dynamical system\nTD 3/3
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-7048@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261123T103000
+DTEND;TZID=Europe/Paris:20261123T123000
+SUMMARY:CM · Outils mathématiques
+LOCATION:BC209 - Bleriot - Salle 209
+DESCRIPTION:Outils mathématiques avancés pour la science des données et 
+ la prise de décision - Projet de science\nCM 7/8
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-7052@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261123T133000
+DTEND;TZID=Europe/Paris:20261123T173000
+SUMMARY:TP · Automatique
+LOCATION:BC408 - Bleriot - Salle 408
+DESCRIPTION:Automatique : Conception des systèmes linéaires et continus\n
+ TP 4/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-7055@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261124T083000
+DTEND;TZID=Europe/Paris:20261124T103000
+SUMMARY:CM · Outils mathématiques
+LOCATION:BC209 - Bleriot - Salle 209
+DESCRIPTION:Outils mathématiques avancés pour la science des données et 
+ la prise de décision - Projet de science\nCM 8/8
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-7056@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261124T103000
+DTEND;TZID=Europe/Paris:20261124T123000
+SUMMARY:Partiel · Psychosociologie & droit social
+LOCATION:AMPHI-017
+DESCRIPTION:Psychosociologie du travail et droit social
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-7057@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261124T133000
+DTEND;TZID=Europe/Paris:20261124T153000
+SUMMARY:TP · Aérodynamique
+LOCATION:BL024 - Bleriot - Salle 024
+DESCRIPTION:Aérodynamique : Dynamique des fluides incompressibles\nTP 1/3 
+ - ne pas déplacer
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-22682@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261124T153000
+DTEND;TZID=Europe/Paris:20261124T170000
+SUMMARY:Atelier CV- Obligatoire
+LOCATION:BC408 - Bleriot - Salle 408
+DESCRIPTION:Atelier CV- Obligatoire
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6747@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261125T083000
+DTEND;TZID=Europe/Paris:20261125T103000
+SUMMARY:TP · Aérodynamique
+LOCATION:BL024 - Bleriot - Salle 024
+DESCRIPTION:Aérodynamique : Dynamique des fluides incompressibles\nTP 2/3 
+ - ne pas déplacer
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6636@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261125T103000
+DTEND;TZID=Europe/Paris:20261125T123000
+SUMMARY:TP · Aérodynamique
+LOCATION:BL024 - Bleriot - Salle 024
+DESCRIPTION:Aérodynamique : Dynamique des fluides incompressibles\nTP 3/3 
+ - ne pas déplacer
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-7028@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261125T133000
+DTEND;TZID=Europe/Paris:20261125T153000
+SUMMARY:TD · Ingénierie des Systèmes
+LOCATION:BC409 - Bleriot - Salle 409
+DESCRIPTION:Ingénierie des Systèmes - Innovation et créativité\nTD 4/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-19252@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261126T133000
+DTEND;TZID=Europe/Paris:20261126T173000
+SUMMARY:Job Dating
+LOCATION:AC204 - Ariane - Salle 204\, AC105 - Ariane - Salle 105\, AC005 - 
+ Ariane - Salle 005
+DESCRIPTION:Job Dating
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6623@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261127T083000
+DTEND;TZID=Europe/Paris:20261127T103000
+SUMMARY:CM · Microcontrôleurs
+LOCATION:BC508 - Bleriot - Salle 508
+DESCRIPTION:Microcontrôleurs et leurs applications\nCM 5/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6624@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261127T103000
+DTEND;TZID=Europe/Paris:20261127T123000
+SUMMARY:TD · Microcontrôleurs
+LOCATION:BC508 - Bleriot - Salle 508
+DESCRIPTION:Microcontrôleurs et leurs applications\nTD 6/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-6625@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261127T133000
+DTEND;TZID=Europe/Paris:20261127T153000
+SUMMARY:CM · Microcontrôleurs
+LOCATION:BC605 - Bleriot - Salle 605
+DESCRIPTION:Microcontrôleurs et leurs applications\nCM 6/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-13008@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261127T153000
+DTEND;TZID=Europe/Paris:20261127T173000
+SUMMARY:TD · Soft Skills & Gestion de projet
+LOCATION:BC506 - Bleriot - Salle 506
+DESCRIPTION:Soft Skills et Gestion de projet - Conduite et gestion de proje
+ t complexe\nTD 3/4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:auriga-7065@ipsa-planning
+DTSTAMP:20261205T093546Z
+DTSTART;TZID=Europe/Paris:20261128T083000
+DTEND;TZID=Europe/Paris:20261128T123000
+SUMMARY:TP · Contrôle des systèmes digitaux
+LOCATION:BC115 - Bleriot - Salle 115
+DESCRIPTION:Contrôle des Système Digitaux\nTP 5/6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:auriga-7069@ipsa-planning
-DTSTAMP:20261205T092853Z
+DTSTAMP:20261205T093546Z
 DTSTART;TZID=Europe/Paris:20261130T133000
 DTEND;TZID=Europe/Paris:20261130T153000
 SUMMARY:TD · Outils mathématiques
@@ -37,7 +1381,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:auriga-7070@ipsa-planning
-DTSTAMP:20261205T092853Z
+DTSTAMP:20261205T093546Z
 DTSTART;TZID=Europe/Paris:20261130T153000
 DTEND;TZID=Europe/Paris:20261130T173000
 SUMMARY:PROJ · Outils mathématiques
@@ -48,7 +1392,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:auriga-7079@ipsa-planning
-DTSTAMP:20261205T092853Z
+DTSTAMP:20261205T093546Z
 DTSTART;TZID=Europe/Paris:20261202T133000
 DTEND;TZID=Europe/Paris:20261202T153000
 SUMMARY:Partiel · Ingénierie des Systèmes
@@ -58,7 +1402,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:auriga-7085@ipsa-planning
-DTSTAMP:20261205T092853Z
+DTSTAMP:20261205T093546Z
 DTSTART;TZID=Europe/Paris:20261202T160000
 DTEND;TZID=Europe/Paris:20261202T170000
 SUMMARY:Partiel · Fabrication additive
@@ -68,7 +1412,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:auriga-7099@ipsa-planning
-DTSTAMP:20261205T092853Z
+DTSTAMP:20261205T093546Z
 DTSTART;TZID=Europe/Paris:20261205T083000
 DTEND;TZID=Europe/Paris:20261205T103000
 SUMMARY:CM · Contrôle des systèmes digitaux
@@ -78,7 +1422,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:auriga-7102@ipsa-planning
-DTSTAMP:20261205T092853Z
+DTSTAMP:20261205T093546Z
 DTSTART;TZID=Europe/Paris:20261205T103000
 DTEND;TZID=Europe/Paris:20261205T123000
 SUMMARY:TD · Contrôle des systèmes digitaux
@@ -88,7 +1432,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:auriga-24701@ipsa-planning
-DTSTAMP:20261205T092853Z
+DTSTAMP:20261205T093546Z
 DTSTART;TZID=Europe/Paris:20261207T093000
 DTEND;TZID=Europe/Paris:20261207T110000
 SUMMARY:Atelier Simulation d'entretien- Obligatoire
@@ -98,7 +1442,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:auriga-7111@ipsa-planning
-DTSTAMP:20261205T092853Z
+DTSTAMP:20261205T093546Z
 DTSTART;TZID=Europe/Paris:20261208T083000
 DTEND;TZID=Europe/Paris:20261208T123000
 SUMMARY:TP · Swarm Robotics
@@ -109,7 +1453,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:auriga-11507@ipsa-planning
-DTSTAMP:20261205T092853Z
+DTSTAMP:20261205T093546Z
 DTSTART;TZID=Europe/Paris:20261209T140000
 DTEND;TZID=Europe/Paris:20261209T173000
 SUMMARY:TOEIC
@@ -120,7 +1464,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:auriga-13017@ipsa-planning
-DTSTAMP:20261205T092853Z
+DTSTAMP:20261205T093546Z
 DTSTART;TZID=Europe/Paris:20261211T153000
 DTEND;TZID=Europe/Paris:20261211T173000
 SUMMARY:TD · Soft Skills & Gestion de projet
@@ -131,7 +1475,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:auriga-7123@ipsa-planning
-DTSTAMP:20261205T092853Z
+DTSTAMP:20261205T093546Z
 DTSTART;TZID=Europe/Paris:20261212T083000
 DTEND;TZID=Europe/Paris:20261212T123000
 SUMMARY:TP · Contrôle des systèmes digitaux
@@ -141,7 +1485,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:auriga-7126@ipsa-planning
-DTSTAMP:20261205T092853Z
+DTSTAMP:20261205T093546Z
 DTSTART;TZID=Europe/Paris:20261215T133000
 DTEND;TZID=Europe/Paris:20261215T153000
 SUMMARY:Partiel · Automatique
@@ -151,7 +1495,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:auriga-7129@ipsa-planning
-DTSTAMP:20261205T092853Z
+DTSTAMP:20261205T093546Z
 DTSTART;TZID=Europe/Paris:20261216T103000
 DTEND;TZID=Europe/Paris:20261216T123000
 SUMMARY:Partiel · Contrôle des systèmes digitaux
@@ -161,7 +1505,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:auriga-7132@ipsa-planning
-DTSTAMP:20261205T092853Z
+DTSTAMP:20261205T093546Z
 DTSTART;TZID=Europe/Paris:20261217T083000
 DTEND;TZID=Europe/Paris:20261217T103000
 SUMMARY:Partiel · Swarm Robotics
@@ -172,7 +1516,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:auriga-11508@ipsa-planning
-DTSTAMP:20261205T092853Z
+DTSTAMP:20261205T093546Z
 DTSTART;TZID=Europe/Paris:20261217T103000
 DTEND;TZID=Europe/Paris:20261217T113000
 SUMMARY:Evaluation des enseignements
